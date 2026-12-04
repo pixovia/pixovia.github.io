@@ -4,22 +4,18 @@ Bookmark & access all Pixovia platforms fast: https://linktr.ee/pixovia
 
 Available Official Pixovia Android Applications (.apk):
 
-1. Pixovia Tube (PTube) [v1.0.0]:
-   A feature-complete video platform for watching, sharing, and streaming long-form videos, Shorts, and playlists.
-   Download APK: https://github.com/pixovia/pixovia.github.io/releases/download/v1.0.ptube/pixovia-tube.apk
-
-2. Pixovia Chat [v1.0.0]:
+1. Pixovia Chat [v1.0.0]:
    Connect securely with real-time messaging, global public chatrooms, direct chats, media sharing, and AI assistants.
    Download APK: https://github.com/pixovia/pixovia.github.io/releases/download/v1.0.chat/pixovia-chat.apk
 
-3. Pixovia Drive [v1.0.0]:
-   Personal cloud storage solution for uploading, organizing, and sharing files securely on Android and Web.
+2. Pixovia Drive [v1.0.0]:
+   Personal cloud storage solution for uploading, organizing, and sharing files securely on Android and Web (https://drive.pixovia.workers.dev).
    Download APK: https://github.com/pixovia/pixovia.github.io/releases/download/v1.0.drive/pixovia-drive.apk
 
-4. Pixovia Learn [v1.0.0]:
-   Comprehensive educational app for organizing study materials, flashcards, notes, and boosting learning efficiency.
+3. Pixovia Learn [v1.0.0]:
+   Comprehensive educational app for organizing study materials, flashcards, notes, and boosting learning efficiency (https://learn.pixovia.workers.dev).
    Download APK: https://github.com/pixovia/pixovia.github.io/releases/download/v1.0.learn/pixovia-learn.apk
 
-5. Pixovia Library [v1.0.0]:
-   High-speed file discovery and repository for multi-part downloads, album organization, and file tag management.
+4. Pixovia Library [v1.0.0]:
+   High-speed file discovery and repository for multi-part downloads, album organization, and file tag management (https://library.pixovia.workers.dev).
    Download APK: https://github.com/pixovia/pixovia.github.io/releases/download/v1.0.library/pixovia-library.apk
