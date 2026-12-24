@@ -8,8 +8,8 @@ Pixovia offers multiple active platforms:
 - Questly by Pixovia Learn: Open, searchable practice question archive with 11,700+ verified competitive exam questions, interactive option checking, and complete text, figure, and video solutions (https://questly.pixovia.workers.dev).
 - Pixovia Chat: Connect securely and chat seamlessly. Join the global Pixovia Chat room, connect with friends, and share high-quality media with zero latency (https://pixovia-chat.pages.dev).
 - Pixovia Sites: A community platform for creating, hosting and exploring small HTML websites (https://pixovia-sites.pages.dev).
-- Pixovia AI: AI platform for image, video, text, audio, and music tools (https://pixovia-ai.pages.dev).
-- Pixovia Blogs: A publishing platform supporting guest and account-based blogging, AI prompt-to-blog creation, AI blog enhancement, and AI-generated post summaries (https://pixovia-blogs.pages.dev).
+- Pixovia AI: AI platform for image, video, text, audio, and music tools (https://ai.pixovia.workers.dev).
+- Pixovia Blogs: A publishing platform supporting guest and account-based blogging, AI prompt-to-blog creation, AI blog enhancement, and AI-generated post summaries (https://blogs.pixovia.workers.dev).
 - Pixovia Music: A completely free music downloader with multi-quality support (https://pixovia-music.pages.dev).
 
 Downloads are available at /download.
