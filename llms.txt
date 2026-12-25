@@ -1,16 +1,19 @@
 Pixovia Ecosystem
 
-Pixovia offers multiple active platforms:
-- PAuth - Pixovia Auth: Centralized authentication, profile, and API key management (https://auth.pixovia.workers.dev).
-- Pixovia File Library: A secure, fast platform for uploading, sharing, and discovering files online (https://library.pixovia.workers.dev).
-- Pixovia Drive: A robust cloud storage app for Android and Web (https://drive.pixovia.workers.dev).
-- Pixovia Learn: A complete learning and study application (https://learn.pixovia.workers.dev).
-- Questly by Pixovia Learn: Open, searchable practice question archive with 11,700+ verified competitive exam questions, interactive option checking, and complete text, figure, and video solutions (https://questly.pixovia.workers.dev).
-- Pixovia Chat: Connect securely and chat seamlessly. Join the global Pixovia Chat room, connect with friends, and share high-quality media with zero latency (https://pixovia-chat.pages.dev).
-- Pixovia Sites: A community platform for creating, hosting and exploring small HTML websites (https://pixovia-sites.pages.dev).
-- Pixovia AI: AI platform for image, video, text, audio, and music tools (https://ai.pixovia.workers.dev).
-- Pixovia Blogs: A publishing platform supporting guest and account-based blogging, AI prompt-to-blog creation, AI blog enhancement, and AI-generated post summaries (https://blogs.pixovia.workers.dev).
-- Pixovia Music: A completely free music downloader with multi-quality support (https://pixovia-music.pages.dev).
+Bookmark all Pixovia sites: https://linktr.ee/pixovia
+
+Pixovia offers 11 active platforms:
+1. PAuth - Pixovia Auth: Centralized authentication, profile, OAuth 2.1 consent, and API key management (https://auth.pixovia.workers.dev).
+2. Pixovia AI: AI platform for multi-model chat, OpenRouter Studio, UncensoredGPT, Boppy AI Music, CinemaOS, DescribeImage, and FreeTTS (https://ai.pixovia.workers.dev).
+3. Pixovia Tube (PTube): Video streaming, vertical Shortz, live streams, 2 GB uploads powered by Pixovia File Library, and custom server support (https://tube.pixovia.workers.dev).
+4. Pixovia File Library: A secure, fast platform for uploading (up to 2 GB per file), sharing, and discovering files online (https://library.pixovia.workers.dev).
+5. Questly by PLearn: Open, searchable practice question archive with 11,700+ verified competitive exam questions, interactive option checking, and complete text, figure, and video solutions (https://questly.pixovia.workers.dev).
+6. Pixovia Blogs: A publishing platform supporting guest and account-based blogging, AI prompt-to-blog creation, AI blog enhancement, and AI-generated post summaries (https://blogs.pixovia.workers.dev).
+7. Pixovia Drive: A robust cloud storage app for Android and Web (https://drive.pixovia.workers.dev).
+8. Pixovia Learn: A complete learning and study application with courses, mock tests, and study library (https://learn.pixovia.workers.dev).
+9. Pixovia Chat: Connect securely and chat seamlessly. Join the global Pixovia Chat room, connect with friends, and share high-quality media with zero latency (https://pixovia-chat.pages.dev).
+10. Pixovia Sites: A community platform for creating, hosting, and exploring small HTML websites (https://pixovia-sites.pages.dev).
+11. Pixovia Music: A completely free music downloader with multi-quality support (https://pixovia-music.pages.dev).
 
 Downloads are available at /download.
 
