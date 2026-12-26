@@ -20,16 +20,20 @@ Featured Official Pixovia Android Applications (.apk):
    Distraction-free learning on Android with structured courses, custom video lectures, timed mock tests, math rendering, and study library (https://learn.pixovia.workers.dev).
    Download APK: https://github.com/pixovia/pixovia.github.io/releases/download/v1.0.web/learn.apk
 
+5. Pixovia Music (PMusic) [v1.0.web]:
+   Free music streaming on Android with background playback, media notification controls, adaptive audio quality, synced lyrics, and local playlists (https://pixovia-music.pages.dev).
+   Download APK: https://github.com/pixovia/pixovia.github.io/releases/download/v1.0.web/music.apk
+
+6. Pixovia Drive [v1.0.web]:
+   Personal cloud storage solution for uploading, organizing, and sharing files securely on Android and Web with background uploads and downloads (https://drive.pixovia.workers.dev).
+   Download APK: https://github.com/pixovia/pixovia.github.io/releases/download/v1.0.web/drive.apk
+
 Other & Legacy Downloads:
 
-5. Uncensored GPT (UGPT) [v1.8.2]:
+7. Uncensored GPT (UGPT) [v1.8.2]:
    Personal uncensored AI assistant with smart model switching.
    Download APK: https://u-gpt.pages.dev/download
 
-6. Pixovia Chat [v1.0]:
+8. Pixovia Chat [v1.0]:
    Instant real-time messaging, global public chatrooms, direct private messages, and media sharing (https://pixovia-chat.pages.dev).
    Download APK: https://library.pixovia.workers.dev/files/cmsm2x1aftedt1dmg92zmlmvj
-
-7. Pixovia Drive [v1.0]:
-   Personal cloud storage solution for uploading, organizing, and sharing files securely on Android and Web (https://drive.pixovia.workers.dev).
-   Download APK: https://library.pixovia.workers.dev/files/cmsm2z087e11wquk78628tav9
