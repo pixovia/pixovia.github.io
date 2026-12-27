@@ -304,7 +304,7 @@
 
             <!-- Pixovia Music -->
             <div data-app="music" onclick="openAppModal('music')"
-                class="app-card glass-card rounded-2xl md:rounded-3xl p-4 md:p-6 border-slate-700 flex flex-col justify-between text-center">
+                class="app-card glass-card rounded-2xl md:rounded-3xl p-4 md:p-6 border-emerald-500/30 flex flex-col justify-between text-center">
                 <div class="flex flex-col items-center">
                     <img src="https://pixovia-music.pages.dev/favicon.svg" alt="Pixovia Music"
                         class="w-14 h-14 md:w-20 md:h-20 rounded-2xl object-cover mb-3 border border-slate-700 shadow-md">
@@ -315,6 +315,28 @@
                 <a href="https://github.com/pixovia/pixovia.github.io/releases/download/v1.0.web/music.apk" download="pixovia-music.apk"
                     onclick="event.stopPropagation()"
                     class="w-full py-2 md:py-3 px-2 md:px-4 bg-emerald-600 hover:bg-emerald-500 text-white font-semibold text-xs md:text-sm rounded-xl transition-colors flex items-center justify-center gap-1.5 mt-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24"
+                        stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+                    </svg>
+                    <span>Download APK</span>
+                </a>
+            </div>
+
+            <!-- Pixovia Drive -->
+            <div data-app="drive" onclick="openAppModal('drive')"
+                class="app-card glass-card rounded-2xl md:rounded-3xl p-4 md:p-6 border-blue-500/30 flex flex-col justify-between text-center">
+                <div class="flex flex-col items-center">
+                    <img src="https://drive.pixovia.workers.dev/favicon.svg" alt="Pixovia Drive"
+                        class="w-14 h-14 md:w-20 md:h-20 rounded-2xl object-cover mb-3 border border-slate-700 shadow-md">
+                    <h2 class="text-base md:text-xl font-bold text-white mb-1">Pixovia Drive</h2>
+                    <span
+                        class="text-[10px] md:text-xs font-semibold px-2 py-0.5 rounded-full bg-slate-800 text-blue-400 mb-2">v1.0.web</span>
+                </div>
+                <a href="https://github.com/pixovia/pixovia.github.io/releases/download/v1.0.web/drive.apk" download="pixovia-drive.apk"
+                    onclick="event.stopPropagation()"
+                    class="w-full py-2 md:py-3 px-2 md:px-4 bg-blue-600 hover:bg-blue-500 text-white font-semibold text-xs md:text-sm rounded-xl transition-colors flex items-center justify-center gap-1.5 mt-2">
                     <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24"
                         stroke="currentColor">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
@@ -365,28 +387,6 @@
                 <a href="https://library.pixovia.workers.dev/files/cmsm2x1aftedt1dmg92zmlmvj" download="pixovia-chat.apk"
                     onclick="event.stopPropagation()"
                     class="w-full py-2 md:py-3 px-2 md:px-4 bg-cyan-600 hover:bg-cyan-500 text-white font-semibold text-xs md:text-sm rounded-xl transition-colors flex items-center justify-center gap-1.5 mt-2">
-                    <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24"
-                        stroke="currentColor">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                            d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
-                    </svg>
-                    <span>Download APK</span>
-                </a>
-            </div>
-
-            <!-- Pixovia Drive -->
-            <div data-app="drive" onclick="openAppModal('drive')"
-                class="app-card glass-card rounded-2xl md:rounded-3xl p-4 md:p-6 border-slate-700 flex flex-col justify-between text-center">
-                <div class="flex flex-col items-center">
-                    <img src="https://drive.pixovia.workers.dev/favicon.svg" alt="Pixovia Drive"
-                        class="w-14 h-14 md:w-20 md:h-20 rounded-2xl object-cover mb-3 border border-slate-700 shadow-md">
-                    <h2 class="text-base md:text-xl font-bold text-white mb-1">Pixovia Drive</h2>
-                    <span
-                        class="text-[10px] md:text-xs font-semibold px-2 py-0.5 rounded-full bg-slate-800 text-blue-400 mb-2">v1.0.web</span>
-                </div>
-                <a href="https://github.com/pixovia/pixovia.github.io/releases/download/v1.0.web/drive.apk" download="pixovia-drive.apk"
-                    onclick="event.stopPropagation()"
-                    class="w-full py-2 md:py-3 px-2 md:px-4 bg-blue-600 hover:bg-blue-500 text-white font-semibold text-xs md:text-sm rounded-xl transition-colors flex items-center justify-center gap-1.5 mt-2">
                     <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24"
                         stroke="currentColor">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
